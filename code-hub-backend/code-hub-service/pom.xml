@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.codehub</groupId>
+        <artifactId>code-hub-backend</artifactId>
+        <version>1.0.0</version>
+    </parent>
+
+    <artifactId>code-hub-service</artifactId>
+    <packaging>jar</packaging>
+
+    <name>Code Hub Service</name>
+    <description>业务逻辑层模块 - Service 接口与实现</description>
+
+    <dependencies>
+        <!-- 依赖 Mapper -->
+        <dependency>
+            <groupId>com.codehub</groupId>
+            <artifactId>code-hub-mapper</artifactId>
+        </dependency>
+
+        <!-- 依赖 Common -->
+        <dependency>
+            <groupId>com.codehub</groupId>
+            <artifactId>code-hub-common</artifactId>
+        </dependency>
+
+        <!-- Spring Boot Security -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-security</artifactId>
+        </dependency>
+
+        <!-- JWT -->
+        <dependency>
+            <groupId>io.jsonwebtoken</groupId>
+            <artifactId>jjwt-api</artifactId>
+        </dependency>
+
+        <!-- Lombok -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <optional>true</optional>
+        </dependency>
+
+        <!-- Spring AI Ollama (API only, runtime in starter) -->
+        <dependency>
+            <groupId>org.springframework.ai</groupId>
+            <artifactId>spring-ai-ollama</artifactId>
+        </dependency>
+    </dependencies>
+</project>
